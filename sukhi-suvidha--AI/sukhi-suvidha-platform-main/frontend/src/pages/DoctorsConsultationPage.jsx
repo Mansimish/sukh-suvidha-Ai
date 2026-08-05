@@ -33,7 +33,7 @@ const DoctorsConsultationPage = () => {
         },
         fee: {
           offline: "₹1000",
-          virtual: "₹800"
+          virtual: "₹80"
         }
       },
       {
